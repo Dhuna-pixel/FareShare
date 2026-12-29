@@ -35,9 +35,9 @@ When you commute daily with friends, roommates, or colleagues (by auto-rickshaw,
 ## 📸 Emulator Feature Showcase
 
 ### 1. Dual Aesthetic Themes & Sculptural 3D Fare Stacks
-Switch in one tap between **Sea-Glass Light Mode** and **Starry Midnight Dark Mode** — complete with custom ride-doodle transit wallpapers (winding dashed highways, metro station lines, auto-rickshaws, cabs, perforated fare tickets, and location pins) and frosted glass-sheen cards.
+Switch in one tap between **Sea-Glass Light Mode** and **Botanical Forest Dark Mode** — complete with custom ride-doodle transit wallpapers (winding dashed highways, metro station lines, auto-rickshaws, cabs, perforated fare tickets, and location pins) and frosted glass-sheen cards.
 
-| ☀️ Sea-Glass Light Mode | 🌙 Starry Midnight Dark Mode |
+| ☀️ Sea-Glass Light Mode | 🌙 Botanical Forest Dark Mode |
 | :---: | :---: |
 | <img src="docs/screenshots/home-light.png" width="380" alt="FareShare Home Light Mode" /> | <img src="docs/screenshots/home-dark.png" width="380" alt="FareShare Home Dark Mode" /> |
 
@@ -73,7 +73,7 @@ Every commuter is assigned a signature card palette, border, accent strip, fare 
 - **📊 Complete Monthly Expenditure (`Shared + Solo`)**
   - Tracks every rupee you actually paid out of pocket each month — combining **Shared rides paid by you** and **Solo commutes** — with a visual ratio bar and breakdown by fare/vehicle type.
 - **🎨 Signature Per-Person "Paid By" Cards & Dual Custom Palettes**
-  - Dedicated per-person card surfaces, borders, vertical accent capsules, and avatars in both **Sea-Glass Light** (`#18376E`, `#6E5890`, `#6BBDC2`, `#9CBE9A`, `#A4BAC4`, `#7E91AF`, `#47838B`) and **Starry Midnight Dark** (`#B5D4C8`, `#AEA989`, `#082674`, `#3365CA`, `#2C7B91`, `#0F4456`, `#463181`) modes.
+  - Dedicated per-person card surfaces, borders, vertical accent capsules, and avatars in both **Sea-Glass Light** (`#18376E`, `#6E5890`, `#6BBDC2`, `#9CBE9A`, `#A4BAC4`, `#7E91AF`, `#47838B`) and **Botanical Forest Dark** (`#000F12`, `#022135`, `#042E56`, `#123628`, `#206477`, `#62762D`, `#6C8752`, `#D5E5D2`, `#A2B982`) modes.
   - Custom multi-layered Android **Adaptive App Icon** (tilted sea-glass cab ticket + 3-tier 3D coin stack + monochrome themed-icon support).
 - **🔒 100% Offline-First & Private**
   - Zero accounts, zero cloud servers, zero ads, and zero network permissions. All data lives locally on your Android device in SQLite.

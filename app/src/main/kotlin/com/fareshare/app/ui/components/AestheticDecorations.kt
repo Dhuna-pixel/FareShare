@@ -50,33 +50,33 @@ fun AestheticBackdrop(
   val isDark = bg.luminance() < 0.1f
 
   // Strictly derived from the user's Light and Dark palettes
-  val topLeftBloom = if (isDark) Color(0xFF082674) else Color(0xFF6BBDC2)
-  val topRightBloom = if (isDark) Color(0xFF463181) else Color(0xFF9CBE9A)
-  val bottomLeftBloom = if (isDark) Color(0xFF0F4456) else Color(0xFF7E91AF)
-  val bottomRightBloom = if (isDark) Color(0xFF2C7B91) else Color(0xFF47838B)
+  val topLeftBloom = if (isDark) Color(0xFF123628) else Color(0xFF6BBDC2)
+  val topRightBloom = if (isDark) Color(0xFF62762D) else Color(0xFF9CBE9A)
+  val bottomLeftBloom = if (isDark) Color(0xFF042E56) else Color(0xFF7E91AF)
+  val bottomRightBloom = if (isDark) Color(0xFF206477) else Color(0xFF47838B)
 
   // Crisp ink tones so patterns are genuinely visible yet soft & harmonious
   val primaryPatternInk = if (isDark) {
-    Color(0xFF3E95AE).copy(alpha = 0.25f)
+    Color(0xFF206477).copy(alpha = 0.34f)
   } else {
     Color(0xFF1F6370).copy(alpha = 0.18f)
   }
   val secondaryPatternInk = if (isDark) {
-    Color(0xFF638BE3).copy(alpha = 0.22f)
+    Color(0xFF6C8752).copy(alpha = 0.28f)
   } else {
     Color(0xFF18376E).copy(alpha = 0.14f)
   }
   val roadRibbonColor = if (isDark) {
-    Color(0xFF2C7B91).copy(alpha = 0.11f)
+    Color(0xFF123628).copy(alpha = 0.32f)
   } else {
     Color(0xFFE6EFF3).copy(alpha = 0.28f)
   }
   val roadDashColor = if (isDark) {
-    Color(0xFFB5D4C8).copy(alpha = 0.24f)
+    Color(0xFFA2B982).copy(alpha = 0.28f)
   } else {
     Color(0xFF1F6370).copy(alpha = 0.22f)
   }
-  val stationFillColor = if (isDark) Color(0xFF082674) else Color(0xFFE6EFF3)
+  val stationFillColor = if (isDark) Color(0xFF022135) else Color(0xFFE6EFF3)
 
   Box(
     modifier = modifier

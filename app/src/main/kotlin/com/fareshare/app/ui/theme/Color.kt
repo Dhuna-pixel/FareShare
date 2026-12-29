@@ -37,35 +37,39 @@ val errorLight = Color(0xFFC4384B)
 val errorContainerLight = Color(0xFFFCE1E4)
 val onErrorContainerLight = Color(0xFF5A0E19)
 
-// DARK: Custom Royal Blue, Cobalt, Ocean Cyan, Abyss Teal & Indigo palette with Seafoam (#B5D4C8) & Champagne (#AEA989) text
-val SeafoamTextDark = Color(0xFFB5D4C8)
-val ChampagneTextDark = Color(0xFFAEA989)
-val CyanElementDark = Color(0xFF2C7B91)
-val DeepRoyalElementDark = Color(0xFF082674)
-val BrightCobaltElementDark = Color(0xFF3365CA)
-val AbyssTealElementDark = Color(0xFF0F4456)
-val RoyalIndigoElementDark = Color(0xFF463181)
+// DARK: Botanical Forest & Deep Fjord palette inspired by reference swatches:
+// #6C8752 (Moss), #62762D (Fern Olive), #123628 (Deep Pine), #000F12 (Midnight Ink),
+// #022135 (Spruce Navy), #042E56 (Fjord Blue), #206477 (Botanical Teal)
+val MistLeafTextDark = Color(0xFFD5E5D2)
+val SunlitMossTextDark = Color(0xFFA2B982)
+val MossOliveElementDark = Color(0xFF6C8752)
+val FernOliveElementDark = Color(0xFF62762D)
+val DeepPineElementDark = Color(0xFF123628)
+val AbyssInkBgDark = Color(0xFF000F12)
+val SpruceNavyElementDark = Color(0xFF052438)
+val FjordBlueElementDark = Color(0xFF042E56)
+val BotanicalTealElementDark = Color(0xFF206477)
 
-val primaryDark = BrightCobaltElementDark
-val onPrimaryDark = SeafoamTextDark
-val primaryContainerDark = Color(0xFF0C317A)
-val onPrimaryContainerDark = SeafoamTextDark
-val secondaryDark = CyanElementDark
-val onSecondaryDark = SeafoamTextDark
-val secondaryContainerDark = RoyalIndigoElementDark
-val onSecondaryContainerDark = SeafoamTextDark
-val tertiaryDark = CyanElementDark
-val onTertiaryDark = SeafoamTextDark
-val tertiaryContainerDark = AbyssTealElementDark
-val onTertiaryContainerDark = SeafoamTextDark
-val backgroundDark = Color(0xFF041238)
-val onBackgroundDark = SeafoamTextDark
-val surfaceDark = DeepRoyalElementDark
-val onSurfaceDark = SeafoamTextDark
-val surfaceVariantDark = Color(0xFF0D3082)
-val onSurfaceVariantDark = ChampagneTextDark
-val outlineDark = CyanElementDark
-val outlineVariantDark = AbyssTealElementDark
+val primaryDark = BotanicalTealElementDark
+val onPrimaryDark = Color(0xFFECF5EC)
+val primaryContainerDark = FjordBlueElementDark
+val onPrimaryContainerDark = MistLeafTextDark
+val secondaryDark = MossOliveElementDark
+val onSecondaryDark = AbyssInkBgDark
+val secondaryContainerDark = Color(0xFF3E4E20)
+val onSecondaryContainerDark = Color(0xFFE4EEDB)
+val tertiaryDark = MossOliveElementDark
+val onTertiaryDark = AbyssInkBgDark
+val tertiaryContainerDark = DeepPineElementDark
+val onTertiaryContainerDark = MistLeafTextDark
+val backgroundDark = AbyssInkBgDark
+val onBackgroundDark = MistLeafTextDark
+val surfaceDark = SpruceNavyElementDark
+val onSurfaceDark = MistLeafTextDark
+val surfaceVariantDark = Color(0xFF0C3144)
+val onSurfaceVariantDark = SunlitMossTextDark
+val outlineDark = BotanicalTealElementDark
+val outlineVariantDark = DeepPineElementDark
 val errorDark = Color(0xFFFF9AA6)
 val errorContainerDark = Color(0xFF5C1622)
 val onErrorContainerDark = Color(0xFFFFDADF)
@@ -152,56 +156,56 @@ val LightAccentColors = AccentColors(
 )
 
 val DarkAccentColors = AccentColors(
-  highlightContainer = AbyssTealElementDark,
-  onHighlightContainer = SeafoamTextDark,
-  mintContainer = Color(0xFF124E63),
-  onMintContainer = SeafoamTextDark,
-  skyContainer = Color(0xFF4C368C),
-  onSkyContainer = SeafoamTextDark,
-  cardBorder = CyanElementDark,
-  accentText = ChampagneTextDark,
+  highlightContainer = DeepPineElementDark,
+  onHighlightContainer = MistLeafTextDark,
+  mintContainer = Color(0xFF174534),
+  onMintContainer = MistLeafTextDark,
+  skyContainer = Color(0xFF144658),
+  onSkyContainer = MistLeafTextDark,
+  cardBorder = BotanicalTealElementDark,
+  accentText = SunlitMossTextDark,
   personStyles = listOf(
-    // Person 1 (Lifted Royal Cobalt Card over darker Midnight BG)
+    // Person 1 (Botanical Teal #206477)
     PersonCardStyle(
-      container = Color(0xFF0E328A),
-      border = BrightCobaltElementDark,
-      pillContainer = Color(0xFF1B48B2),
-      avatarBg = BrightCobaltElementDark,
+      container = Color(0xFF0A3342),
+      border = BotanicalTealElementDark,
+      pillContainer = Color(0xFF154E61),
+      avatarBg = BotanicalTealElementDark,
     ),
-    // Person 2 (Lifted Abyss Ocean Teal Card over darker Midnight BG)
+    // Person 2 (Sage Moss Olive #6C8752)
     PersonCardStyle(
-      container = AbyssTealElementDark,
-      border = CyanElementDark,
-      pillContainer = Color(0xFF185D75),
-      avatarBg = CyanElementDark,
+      container = Color(0xFF183623),
+      border = MossOliveElementDark,
+      pillContainer = Color(0xFF285035),
+      avatarBg = MossOliveElementDark,
     ),
-    // Person 3 (Lifted Royal Indigo Card)
+    // Person 3 (Fjord Prussian Blue #042E56)
     PersonCardStyle(
-      container = RoyalIndigoElementDark,
-      border = Color(0xFF846AD4),
-      pillContainer = Color(0xFF5B41A3),
-      avatarBg = Color(0xFF684EB8),
+      container = Color(0xFF072E54),
+      border = Color(0xFF2D6DA8),
+      pillContainer = Color(0xFF0F4578),
+      avatarBg = Color(0xFF29669E),
     ),
-    // Person 4 (Lifted Deep Emerald Card)
+    // Person 4 (Warm Fern Olive #62762D)
     PersonCardStyle(
-      container = Color(0xFF0E423A),
-      border = Color(0xFF369E7E),
-      pillContainer = Color(0xFF175E53),
-      avatarBg = Color(0xFF257A5F),
+      container = Color(0xFF243014),
+      border = FernOliveElementDark,
+      pillContainer = Color(0xFF3A4C20),
+      avatarBg = FernOliveElementDark,
     ),
-    // Person 5 (Lifted Deep Berry Card)
+    // Person 5 (Deep Pine Emerald #123628)
     PersonCardStyle(
-      container = Color(0xFF472054),
-      border = Color(0xFFA864B8),
-      pillContainer = Color(0xFF612D73),
-      avatarBg = Color(0xFF874594),
+      container = DeepPineElementDark,
+      border = Color(0xFF338A6A),
+      pillContainer = Color(0xFF1C5440),
+      avatarBg = Color(0xFF2B7A5E),
     ),
-    // Person 6 (Lifted Steel Blue Card)
+    // Person 6 (Deep Cypress Slate)
     PersonCardStyle(
-      container = Color(0xFF163661),
-      border = Color(0xFF5E8BC7),
-      pillContainer = Color(0xFF224E8A),
-      avatarBg = Color(0xFF476FA3),
+      container = Color(0xFF102A38),
+      border = Color(0xFF4C8094),
+      pillContainer = Color(0xFF1B4357),
+      avatarBg = Color(0xFF3C6E80),
     ),
   ),
 )
